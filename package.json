@@ -1,0 +1,16 @@
+{
+  "name": "simple-web-app",
+  "version": "1.0.0",
+  "description": "Simple web application for DevOps assignment",
+  "main": "app.js",
+  "scripts": {
+  "start": "node app.js",
+  "test": "node test.js"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
