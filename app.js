@@ -5,7 +5,18 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 
 app.get("/", (req, res) => {
-    res.send("<h1>Hello from my Web App!</h1>");
+    res.send(`
+        <html>
+            <head>
+                <title>Simple Web App</title>
+            </head>
+            <body>
+                <h1>Hello from my Web App!</h1>
+                <p>This app is built with Node.js and Express.</p>
+                <p>Dockerized and ready for deployment.</p>
+            </body>
+        </html>
+    `);
 });
 
 app.get("/health", (req, res) => {
