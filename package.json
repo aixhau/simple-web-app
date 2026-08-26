@@ -4,13 +4,22 @@
   "description": "Simple web application for DevOps assignment",
   "main": "app.js",
   "scripts": {
-  "start": "node app.js",
-  "test": "node test.js"
-},
+    "start": "node app.js",
+    "test": "node test.js"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "express": "^4.19.2"
-  }
+    "express": "^4.22.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aixhau/simple-web-app.git"
+  },
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/aixhau/simple-web-app/issues"
+  },
+  "homepage": "https://github.com/aixhau/simple-web-app#readme"
 }
